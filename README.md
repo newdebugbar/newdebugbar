@@ -15,6 +15,8 @@ It includes first-class support for AI coding agents through its local MCP serve
 
 Everything you need to install and use The New Debug Bar is available in the [official documentation](https://newdebugbar.com/docs).
 
+I used the browser inspector and MCP to trace a Laravel page from 21 queries down to 2. [Read the walkthrough](https://benjamincrozat.com/laravel-n-plus-one-new-debug-bar) or [run the example app](examples/n-plus-one).
+
 ## Why I built The New Debug Bar
 
 I'm [Benjamin Crozat](https://x.com/benjamincrozat), and I built The New Debug Bar because I wanted a debug bar that looks modern and is pleasant to use every day. Its clearer interface, favorite inspectors, and command palette make everyday debugging more convenient. Built-in MCP support gives coding agents direct access to focused debug data, making them faster and easier to work with.
